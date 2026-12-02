@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f3">
+  <title>Hisob — shaxsiy kabinetingiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Hisob bosh sahifasi">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>hisob<span class="brand-period">.</span></span>
+      </a>
+      <span class="topbar-note">Shaxsiy kabinetingiz</span>
+    </header>
+
+    <section class="layout" aria-labelledby="page-title">
+      <div class="intro">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> SODDA. XAVFSIZ. SIZNIKI.</span>
+        <h1 id="page-title">Muhim ma’lumotlaringiz<br>bir joyda.</h1>
+        <p>Shaxsiy kabinetingizga kiring yoki yangi hisob yarating. Ma’lumotlaringiz faqat shu qurilmada saqlanadi.</p>
+        <div class="intro-foot">
+          <span class="shield-icon" aria-hidden="true">✓</span>
+          <span>Shaxsiy ma’lumotlaringiz himoyalangan</span>
+        </div>
+      </div>
+
+      <section class="auth-card" id="auth-card" aria-label="Hisobga kirish yoki ro‘yxatdan o‘tish">
+        <div class="card-heading">
+          <div>
+            <p class="card-kicker" id="form-kicker">XUSH KELIBSIZ</p>
+            <h2 id="form-title">Hisobga kirish</h2>
+          </div>
+          <span class="card-index" aria-hidden="true">01</span>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Hisob amali">
+          <button class="tab is-active" id="login-tab" type="button" role="tab" aria-selected="true">Kirish</button>
+          <button class="tab" id="register-tab" type="button" role="tab" aria-selected="false">Ro‘yxatdan o‘tish</button>
+        </div>
+
+        <form id="login-form" class="form" novalidate>
+          <label class="field">
+            <span>Telefon raqam</span>
+            <input name="phone" type="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required>
+          </label>
+          <label class="field">
+            <span>Parol</span>
+            <input name="password" type="password" autocomplete="current-password" placeholder="Parolingizni kiriting" required>
+          </label>
+          <button class="submit-button" type="submit">Hisobga kirish <span aria-hidden="true">→</span></button>
+        </form>
+
+        <form id="register-form" class="form is-hidden" novalidate>
+          <div class="field-row">
+            <label class="field">
+              <span>Ism</span>
+              <input name="firstName" type="text" autocomplete="given-name" placeholder="Ismingiz" required>
+            </label>
+            <label class="field">
+              <span>Familiya</span>
+              <input name="lastName" type="text" autocomplete="family-name" placeholder="Familiyangiz" required>
+            </label>
+          </div>
+          <label class="field">
+            <span>Telefon raqam</span>
+            <input name="phone" type="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required>
+          </label>
+          <label class="field">
+            <span>Elektron pochta</span>
+            <input name="email" type="email" autocomplete="email" placeholder="example@email.com" required>
+          </label>
+          <label class="field">
+            <span>Parol <span class="field-hint">kamida 8 ta belgi</span></span>
+            <input name="password" type="password" autocomplete="new-password" placeholder="Yangi parol yarating" minlength="8" required>
+          </label>
+          <button class="submit-button" type="submit">Hisob yaratish <span aria-hidden="true">→</span></button>
+        </form>
+
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <p class="card-note"><span aria-hidden="true">◇</span> Ma’lumotlar ushbu brauzerda saqlanadi</p>
+      </section>
+
+      <section class="profile-card is-hidden" id="profile-card" aria-labelledby="profile-title">
+        <div class="profile-top">
+          <div>
+            <p class="card-kicker">SHAXSIY KABINET</p>
+            <h2 id="profile-title">Profilingiz</h2>
+          </div>
+          <span class="profile-badge"><span></span> Faol</span>
+        </div>
+        <div class="avatar" id="profile-avatar" aria-hidden="true">H</div>
+        <h3 class="profile-name" id="profile-name"></h3>
+        <p class="profile-caption">Hisobingizdagi ma’lumotlar</p>
+        <dl class="profile-details">
+          <div class="detail-row">
+            <dt>Telefon raqam</dt>
+            <dd id="profile-phone"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Elektron pochta</dt>
+            <dd id="profile-email"></dd>
+          </div>
+        </dl>
+        <button class="logout-button" id="logout-button" type="button">Hisobdan chiqish <span aria-hidden="true">↗</span></button>
+        <p class="card-note"><span aria-hidden="true">◇</span> Profil faqat tizimga kirgandan keyin ochiladi</p>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>© 2025 hisob.</span>
+      <span>Shaxsiy ma’lumotlar — shaxsiy hudud.</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
